@@ -8,7 +8,7 @@ DrainWatch BD is a ward-level decision-support prototype. It combines citizen an
 
 Built for the BIP World Town Planning Day 2026 **Apps4Solutions** challenge (Track B). Built with AI tools.
 
-**Live app:** _add your `*.streamlit.app` link here_ &nbsp;·&nbsp; **Team:** _add names here_
+**Live app:** https://drainwatch-bd.streamlit.app/
 
 Supports **SDG 11** (sustainable cities and communities), **SDG 13** (climate action) and **SDG 6** (clean water and sanitation), and the New Urban Agenda's emphasis on working with communities.
 
@@ -99,8 +99,6 @@ python -m pytest -q          # 64 tests, no network needed
 python -m drainwatch.qa      # live pre-flight check (needs internet)
 python -m drainwatch.cli --place Dhaka   # command-line ranked queue
 ```
-
-Optional AI brief: copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and add a Google AI Studio key. Never commit that file (it is git-ignored). Deployment steps and the pre-submission checklist are in [DEPLOY.md](DEPLOY.md).
 
 ## Project layout
 
